@@ -98,6 +98,7 @@ while running:
     translation_pos = [0,0,11]
     #translation_pos = [2*math.sin(dt*.35),3*math.sin(dt*.5),3.5+1.5*math.sin(dt*1.5)]
 
+    #-1 to the vertex because obj is 1-index list and python is normal
     for f in faces:
         for i in range(len(f)):
             p1 = i
